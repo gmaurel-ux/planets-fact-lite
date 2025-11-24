@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+body {
+	margin: 0;
+	background-color: #070724;
+	color: #ffffff;
+	font-family: Antonio;
+}
+nav {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	border-bottom: 1px solid #38384F;
+	border-top: 1px solid #38384F;
+}
+main {
+	display: flex;
+	flex-direction: column;
+}
+.MID-page {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+p {
+	font-size: 20px;
+	font-family: League Spartan;
+}
+.P-text-grey {
+	color: #38384f;
+}
+.P-text-grey-hov {
+	color: #38384f;
+}
+.P-text-grey-hov:hover {
+	color: #ffffff;
+	border-bottom: 5px solid #cd5120;
+}
+a {
+	text-decoration: none;
+	color: #838391;
+}
+.wiki {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	gap: 10px;
+}
+.Group-Grid-caracteristique {
+	display: grid;
+	grid-template-areas:
+		"a b"
+		"c d";
+	gap: 20px;
+}
+.box1 {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	border: 1px solid white;
+	padding: 10px;
+	gap: 15px;
+	grid-area: a;
+}
+.box2 {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	border: 1px solid white;
+	padding: 10px;
+	gap: 15px;
+	grid-area: b;
+}
+.box3 {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	border: 1px solid white;
+	padding: 10px;
+	gap: 15px;
+	grid-area: c;
+}
+.box4 {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	border: 1px solid white;
+	padding: 10px;
+	gap: 15px;
+	grid-area: d;
+}
+@media screen and (min-width: 500px) {
+	header {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	main {
+		margin: 3%;
+	}
+	nav {
+		justify-content: center;
+		gap: 40px;
+        width: 100%;
+		border-top: none;
+	}
+	.Planet-six {
+		display: flex;
+		align-self: center;
+		width: 420px;
+		height: 420px;
+	}
+	.MID-page {
+		text-align: start;
+	}
+	.wiki {
+		justify-content: start;
+	}
+	.Group-Grid-caracteristique {
+		grid-template-areas: "a b c d ";
+		gap: 10px;
+	}
+    .box1 {
+        flex-direction: column;
+    }
+    .box2 {
+        flex-direction: column;
+    }
+    .box3 {
+        flex-direction: column;
+    }
+    .box4 {
+        flex-direction: column;
+    }
+}
+@media screen and (min-width: 1200px) {
+	header {
+		flex-direction: row;
+        border-bottom: 1px solid #38384F;
+        justify-content: space-between;
+	}
+    nav {
+        border: none;
+        width: max-content;
+    }
+    .MID-page {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .Planet-six {
+        width: 660px;
+        height: 660px;
+    }
+}
